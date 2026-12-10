@@ -1,0 +1,282 @@
+[
+  {
+    "id": "friedger",
+    "title": "Friedger: Stacks Exploited",
+    "url": "https://github.com/friedger/stacks-exploited/tree/5acf4d5b8e61e4844221aa268e3ed21e3420eec7",
+    "publisher": "Community index",
+    "limitation": "Starting point, not an exhaustive incident census.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "arkadiko-2021",
+    "title": "Arkadiko Swap Detailed Post Mortem",
+    "url": "https://arkadikofinance.medium.com/arkadiko-swap-detailed-post-mortem-b79f8a68f922",
+    "publisher": "Project, 2021-10-28",
+    "limitation": "Later account; differs from preliminary pool-loss percentage.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "arkadiko-initial",
+    "title": "Arkadiko Swap initial post mortem",
+    "url": "https://arkadikofinance.medium.com/arkadiko-swap-post-mortem-f38cef95ff28",
+    "publisher": "Project, 2021",
+    "limitation": "Preliminary figures; do not mix with detailed account.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "lydian",
+    "title": "Lydian incident thread, preserved by Friedger",
+    "url": "https://github.com/friedger/stacks-exploited/blob/5acf4d5b8e61e4844221aa268e3ed21e3420eec7/exploits/2023-lydian.md",
+    "publisher": "Project account preserved by community",
+    "limitation": "Original thread not independently retrieved; recovery is team-reported.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "lydian-original",
+    "title": "Original Lydian thread",
+    "url": "https://twitter.com/Lydian_DAO/status/1690663514774396928",
+    "publisher": "Project, 2023",
+    "limitation": "Locator; accessed through the preserved transcription above.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "pox2",
+    "title": "PoX-2 stack-increase incident discussion",
+    "url": "https://forum.stacks.org/t/a-bug-in-stacks-increase-call-is-impacting-stacking-rewards-this-cycle/14867",
+    "publisher": "Community/core contributors, 2023-04-19 onward",
+    "limitation": "Initial estimates and later updates; initial evidence suggested accidental activation.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "zest",
+    "title": "Zest Protocol Security Update",
+    "url": "https://www.zestprotocol.com/blog/zest-protocol-security-update",
+    "publisher": "Project, 2024-04-16",
+    "limitation": "Uses 322k STX and April 11; some aggregators differ.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "zest-audit",
+    "title": "Zest Protocol Borrow Audit Report",
+    "url": "https://www.coinfabrik.com/blog/zest-protocol-borrow-audit-report/",
+    "publisher": "Auditor, 2024-02-19",
+    "limitation": "Report existence is not proof all deployed components were covered.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "beosin",
+    "title": "Stacks and its Clarity Contract Security",
+    "url": "https://official.beosin.com/resources/stacks-and-its-clarity-contract-security",
+    "publisher": "Security researcher, 2025-01-19",
+    "limitation": "Technical analysis of Zest and Charisma; not independently reproduced here.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "alex-phish",
+    "title": "ALEX phishing statement",
+    "url": "https://x.com/ALEXLabBTC/status/1791020176332230988",
+    "publisher": "Project, 2024-05",
+    "limitation": "Post text retrieved through FxTwitter; key compromise attribution is reported.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "alex-certik",
+    "title": "CertiK: ALEX incident",
+    "url": "https://www.certik.com/blog/alex",
+    "publisher": "Security researcher, 2024-05-16",
+    "limitation": "Bridge and Stacks scopes differ; inconsistent STX dollar conversion is not used.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "alex-rekt",
+    "title": "ALEX Lab Rekt",
+    "url": "https://rekt.news/alexlab-rekt",
+    "publisher": "Independent report, 2024-05-17",
+    "limitation": "Native STX amount attributed to incident reporting, not a new chain reconciliation.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "charisma",
+    "title": "Charisma incident statement",
+    "url": "https://x.com/CharismaBTC/status/1837430901749244080",
+    "publisher": "Project, 2024-09-21",
+    "limitation": "Text retrieved through FxTwitter; disclosure date, not verified exact attack onset.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "alex-2025",
+    "title": "LABUBU: Toy Story Gone Wrong",
+    "url": "https://www.clarityalliance.org/articles/labubu",
+    "publisher": "Clarity Alliance, 2025-07-11",
+    "limitation": "Detailed transaction analysis; dollar total attributed to ALEX.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "alex-foundation",
+    "title": "June 6 ALEX Incident",
+    "url": "https://stacks.foundation/june-6-alex-incident",
+    "publisher": "Stacks Foundation, 2025-06-09",
+    "limitation": "Distinguishes application verification failure from base-layer behavior.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "alex-audit",
+    "title": "ALEX Self-Listing Pool Audit 2025-02",
+    "url": "https://cdn.alexgo.io/pdf/ALEX_Self-Listing_Pool_Audit_2025-02.pdf",
+    "publisher": "Audit artifact",
+    "limitation": "Scope/version comparison remains pending; do not infer exploited code was covered.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "arkadiko-2026",
+    "title": "Arkadiko Governance Attack \u2014 Post-Mortem and Recovery Update",
+    "url": "https://arkadikofinance.medium.com/arkadiko-governance-attack-post-mortem-and-recovery-update-f9d948a7ffac",
+    "publisher": "Project, 2026-10-30",
+    "limitation": "Recovery claims are as of publication; treasury replacement is not stolen-fund recovery.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "bitquery",
+    "title": "Arkadiko and StackSwap governance investigation",
+    "url": "https://www.bitquery.io/investigations/arkadiko-hack",
+    "publisher": "Bitquery, verified 2026-10-23",
+    "limitation": "Independent investigation with transactions; dollar values are estimates.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "fakfun",
+    "title": "White-hatting the fak.fun pool exploit",
+    "url": "https://fak.fun/m/blog/fakfun-pool-whitehat",
+    "publisher": "Project, 2026-12",
+    "limitation": "Public page text inspected in its local publishing source because browser text extraction failed; related to this repository maintainer.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "orangehats",
+    "title": "Orange Hats allocation announcement",
+    "url": "https://github.com/orgs/stacks-network/discussions/509#discussioncomment-9670739",
+    "publisher": "Bitcoin L2 Labs / working-group discussion, 2024-06-04",
+    "limitation": "Allocation announcement, not a spending ledger.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "orangehats-tweet",
+    "title": "Stacks Orange Hats announcement",
+    "url": "https://x.com/Stacks/status/1798369770082881912",
+    "publisher": "Stacks, 2024-06-05",
+    "limitation": "Post retrieved through FxTwitter.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "hypernative",
+    "title": "Projects on Stacks can access Hypernative tools",
+    "url": "https://www.hypernative.io/insights/blog/projects-on-stacks-can-now-access-hypernatives-real-time-security-tools",
+    "publisher": "Vendor, 2024-11-12",
+    "limitation": "Free monitoring and paid response tiers; availability is not universal enrollment.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "exvul",
+    "title": "Exvul public audit reports, OrangeHats section",
+    "url": "https://github.com/exvulsec/auditreport/tree/07cf933cf9d71b9036ca0bd16ebfd86044680e7e",
+    "publisher": "Security vendor",
+    "limitation": "BSD Money and DCA reports are artifacts; scope/quality not reassessed here.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "rendezvous",
+    "title": "Rendezvous Clarity fuzzer",
+    "url": "https://github.com/stx-labs/rendezvous",
+    "publisher": "Open-source tooling",
+    "limitation": "Existence verified; specific Orange Hats funding attribution unconfirmed.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "immunefi",
+    "title": "sBTC security partnership announcement",
+    "url": "https://www.theblock.co/sponsored/2024-11-19-leading-crowdsourced-security-platform-immunefi-teams-up-with-asymmetric-research-bitcoin-l2-labs-to-bolster-sbtc-security-326835",
+    "publisher": "Sponsored announcement, 2024-11-19",
+    "limitation": "Names Orange Hats funding; not an expense reconciliation.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "endowment",
+    "title": "Endowment grants program",
+    "url": "https://stacksendowment.co/docs/grants-program-overview",
+    "publisher": "Stacks Endowment",
+    "limitation": "Program description, not proof all demand is served.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "endowment-start",
+    "title": "Getting Started grants",
+    "url": "https://stacksendowment.co/docs/getting-started-track",
+    "publisher": "Stacks Endowment",
+    "limitation": "Published funding ranges and milestone timing can change.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "endowment-tracks",
+    "title": "Endowment grant tracks",
+    "url": "https://stacksendowment.co/docs/grants-tracks",
+    "publisher": "Stacks Endowment",
+    "limitation": "Security/infrastructure included in stated scope.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "endowment-cohort",
+    "title": "DeGrants cohort 4",
+    "url": "https://stacksendowment.co/blog/degrants-cohort-4",
+    "publisher": "Stacks Endowment, 2026-08-05",
+    "limitation": "Over 200 applications, six projects, $25k; not an audit-only funding round.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "endowment-projects",
+    "title": "Endowment project register",
+    "url": "https://grants.stacksendowment.co/projects",
+    "publisher": "Stacks Endowment",
+    "limitation": "Public project and milestone records; not independently reconciled payments.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "aibtc",
+    "title": "AIBTC bounty board",
+    "url": "https://aibtc.com/bounties",
+    "publisher": "AIBTC",
+    "limitation": "Open board, not a certification service.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "aibtc-case",
+    "title": "CityCoins CCIP-028 bounty",
+    "url": "https://aibtc.com/bounties/mw4761qx68024266725f",
+    "publisher": "AIBTC bounty board",
+    "limitation": "Board status and author payment record differ; see case study.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "aibtc-review",
+    "title": "CCIP-028 author adjudication and fixes",
+    "url": "https://github.com/Rapha-btc/citycoins-protocol/blob/feat/ccd015-redemption-book/README-audit-bounty-ccip028.md",
+    "publisher": "Project maintainer",
+    "limitation": "Public branch file blob 418cc8df5c0bcd8f758208459477807c37e0c990; first-party classifications.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "llama",
+    "title": "DefiLlama protocols API",
+    "url": "https://api.llama.fi/protocols",
+    "publisher": "TVL data provider",
+    "limitation": "Use chainTvls.Stacks, not global TVL. Coverage is not exhaustive.",
+    "reviewed_on": "2026-12-10"
+  },
+  {
+    "id": "sip000",
+    "title": "SIP-000 process",
+    "url": "https://github.com/stacksgov/sips/blob/main/sips/sip-000/sip-000-stacks-improvement-proposal-process.md",
+    "publisher": "Stacks SIP process",
+    "limitation": "Community repo poll is not formal ratification.",
+    "reviewed_on": "2026-12-10"
+  }
+]

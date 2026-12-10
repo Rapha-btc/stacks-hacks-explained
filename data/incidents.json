@@ -1,0 +1,131 @@
+[
+  {
+    "id": "2021-arkadiko-swap",
+    "title": "Arkadiko: the wrong receipt opened the real pool",
+    "date": "2021-10-27",
+    "classification": "asset-identity-validation",
+    "reported_impact": "400,000 STX + 740,000 USDA; approximately $1.5m at publication, team estimate",
+    "sources": [
+      "arkadiko-2021",
+      "arkadiko-initial"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2021-arkadiko-swap.md"
+  },
+  {
+    "id": "2023-pox2",
+    "title": "PoX-2: a harmful bug need not be a deliberate attack",
+    "date": "2023-04-19 (public disclosure)",
+    "classification": "reward-state-accounting",
+    "reported_impact": "Unequal BTC reward allocation; final reconciled amount not established here",
+    "sources": [
+      "pox2"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2023-pox2.md"
+  },
+  {
+    "id": "2023-lydian",
+    "title": "Lydian: the old governance door remained open",
+    "date": "2023-08-10",
+    "classification": "governance-and-retired-authority",
+    "reported_impact": "LP assets removed; final reconciled gross value unknown",
+    "sources": [
+      "lydian",
+      "lydian-original"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2023-lydian.md"
+  },
+  {
+    "id": "2024-zest",
+    "title": "Zest: counting the same collateral more than once",
+    "date": "2024-04-11",
+    "classification": "duplicate-input-accounting",
+    "reported_impact": "322,000 STX removed, according to Zest",
+    "sources": [
+      "zest",
+      "zest-audit",
+      "beosin"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2024-zest.md"
+  },
+  {
+    "id": "2024-alex",
+    "title": "ALEX/XLink: a stolen key inherited real power",
+    "date": "2024-05-14 onward",
+    "classification": "credential-compromise-and-privileged-control",
+    "reported_impact": "13.7m STX reported taken from Stacks vaults; bridge losses have a separate scope",
+    "sources": [
+      "alex-phish",
+      "alex-certik",
+      "alex-rekt"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2024-alex.md"
+  },
+  {
+    "id": "2024-charisma",
+    "title": "Charisma: the contract was made to act with its own authority",
+    "date": "2024-09-21 (public disclosure)",
+    "classification": "execution-context-and-privilege-escalation",
+    "reported_impact": "183,548 STX proceeds reported by the project",
+    "sources": [
+      "charisma",
+      "beosin"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2024-charisma.md"
+  },
+  {
+    "id": "2025-alex",
+    "title": "ALEX: a failed deployment passed as proof of live code",
+    "date": "2025-06-06",
+    "classification": "deployment-verification-and-privilege-escalation",
+    "reported_impact": "$8,373,227.13 at the project’s reported valuation",
+    "sources": [
+      "alex-2025",
+      "alex-foundation",
+      "alex-audit"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2025-alex.md"
+  },
+  {
+    "id": "2026-arkadiko-governance",
+    "title": "Arkadiko: a valid vote authorized an invalid use of funds",
+    "date": "2026-10-22",
+    "classification": "governance-capture-and-unbounded-authority",
+    "reported_impact": "2,065,481.479441 stSTX and 1.65221692 sBTC reported withdrawn",
+    "sources": [
+      "arkadiko-2026"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2026-arkadiko-governance.md"
+  },
+  {
+    "id": "2026-stackswap",
+    "title": "StackSwap: two competing governance takeovers",
+    "date": "2026-07 proposal; 2026-10-20 withdrawals/takeover",
+    "classification": "governance-capture",
+    "reported_impact": "98,034 STX attributed to the earlier actor; other assets need separate reconciliation",
+    "sources": [
+      "bitquery"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2026-stackswap.md"
+  },
+  {
+    "id": "2026-fakfun",
+    "title": "fak.fun: small rounding errors accumulated into withdrawals",
+    "date": "2026-12-03",
+    "classification": "rounding-and-incomplete-emergency-controls",
+    "reported_impact": "Final loss/recovery totals not reconciled; the public update contains interim estimates",
+    "sources": [
+      "fakfun"
+    ],
+    "evidence_status": "sourced account; not reproduced",
+    "path": "incidents/2026-fakfun.md"
+  }
+]
